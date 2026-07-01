@@ -174,8 +174,8 @@ Maior alavanca de qualidade. Tudo abaixo é determinístico e testável sem DOM:
 - Botões de indicador no player (`inject.js:294-306`) sem `aria-label`; adicionar
   rótulos (“velocidade”, “latência”, “buffer”).
 - **Feito:** helper `wireRadiogroup` (roving tabindex + setas/Home/End) nos cartões
-  de modo; `aria-label` localizados nos indicadores (viajam no detalhe das
-  settings, pois o motor não acessa `chrome.i18n`).
+  de modo e nos chips de doação; `aria-label` localizados nos indicadores (viajam
+  no detalhe das settings, pois o motor não acessa `chrome.i18n`).
 
 ### U3 — Firefox
 - `content.js:46` já usa `cloneInto` (intenção de Firefox), mas falta
