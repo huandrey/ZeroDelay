@@ -356,6 +356,42 @@ body {
     color: var(--text-faint);
 }
 
+/* "Jump to live now" chip — same signal as the keyboard shortcut. */
+.go-live-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0 0;
+    padding: 8px 14px;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent-strong);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 150ms var(--ease), border-color 150ms var(--ease);
+}
+
+.go-live-chip::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.go-live-chip:hover {
+    background: var(--accent-glow);
+}
+
+.go-live-chip:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
 /* ---------------------------------------------------------------- Advanced */
 .advanced-toggle {
     display: flex;

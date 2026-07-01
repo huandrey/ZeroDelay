@@ -111,6 +111,14 @@ function renderModes() {
     }
 }
 
+/** Wire the "Jump to live now" chip. Uses the same `emitGoLive` signal as the shortcut; hidden while the mode is Off. */
+function renderGoLive() {
+    const btn = $('#go-live');
+    btn.textContent = L.goLive;
+    btn.addEventListener('click', () => common.emitGoLive(v => chrome.storage.local.set(v)));
+    updaters.push(() => { btn.hidden = common.deriveMode(state) === 'off'; });
+}
+
 function buildRow({ label, control }) {
     const main = el('div', { class: 'row-main' }, el('div', { class: 'row-label', text: label }));
     return el('div', { class: 'row' }, main, el('div', { class: 'row-control' }, control));
@@ -392,6 +400,7 @@ function refresh() {
     state = resolve(data);
     renderStatic();
     renderModes();
+    renderGoLive();
     renderIndicators();
     renderAdvancedToggle();
     renderReset();

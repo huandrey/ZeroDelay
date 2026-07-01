@@ -167,6 +167,9 @@
    "supportCtaBtn": {
       "message": "Support"
    },
+   "goLive": {
+      "message": "Jump to live now"
+   },
    "commandToggleDesc": {
       "message": "Turn ZeroDelay on/off"
    },

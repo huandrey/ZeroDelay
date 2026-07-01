@@ -189,7 +189,7 @@ Maior alavanca de qualidade. Tudo abaixo é determinístico e testável sem DOM:
 
 ### U5 — Recursos opcionais
 - Memória de modo por canal (lembrar o modo escolhido por `channelId`).
-- Chip “ir ao vivo agora” no popup, além do skip automático.
+- ✅ Chip “ir ao vivo agora” no popup, além do skip automático — **feito**.
 - **Nota de migração:** a chave persistida `skipThreathold` (grafia incorreta de
   *threshold*, em `common.js`/`content.js`/`inject.js`) só deve ser renomeada com
   migração de storage — caso contrário zera o ajuste de usuários existentes. Baixa
