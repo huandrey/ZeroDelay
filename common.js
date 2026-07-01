@@ -94,6 +94,9 @@ export const label = {
     supportBtn: msg('supportBtn', 'Apoiar'),
     supportCtaText: msg('supportCtaText', 'Curtindo? Me ajuda com um cafezinho 🙏'),
     supportCtaBtn: msg('supportCtaBtn', 'Apoiar via PIX'),
+
+    // "Jump to live" chip label (popup)
+    goLive: msg('goLive', 'Ir ao vivo agora'),
 };
 
 // ---------------------------------------------------------------------------

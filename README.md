@@ -26,7 +26,7 @@ YouTube.
 - Funciona também no player incorporado do YouTube
 - Atalhos de teclado para ligar/desligar (`Alt+Shift+Y`) e pular para o ao vivo
   (`Alt+Shift+L`) — `⌘+Shift+…` no Mac —, reconfiguráveis em
-  `chrome://extensions/shortcuts`
+  `chrome://extensions/shortcuts`, além de um botão "Ir ao vivo agora" no popup
 
 ## Configurações
 

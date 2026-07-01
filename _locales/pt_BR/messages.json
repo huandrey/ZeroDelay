@@ -167,6 +167,9 @@
    "supportCtaBtn": {
       "message": "Apoiar via PIX"
    },
+   "goLive": {
+      "message": "Ir ao vivo agora"
+   },
    "commandToggleDesc": {
       "message": "Ativar/desativar o ZeroDelay"
    },
