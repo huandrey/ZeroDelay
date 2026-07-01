@@ -303,6 +303,10 @@ function renderSupport() {
         }, L.supportCustom);
         amountsBox.append(chips.custom);
 
+        // Arrow-key navigation for the amount radiogroup (activation = click).
+        const chipItems = [...pix.PIX_AMOUNTS.map(v => chips[String(v)]), chips.custom];
+        wireRadiogroup(amountsBox, chipItems, idx => chipItems[idx].click());
+
         custom.addEventListener('input', () => {
             const v = parseFloat(custom.value);
             amount = (Number.isFinite(v) && v > 0) ? v : 0;
